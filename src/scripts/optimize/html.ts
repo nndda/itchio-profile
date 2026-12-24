@@ -1,11 +1,11 @@
 import { minifyFragment } from "@swc/html";
-import { readTxtFile, writeTxtFile } from "@utils";
+import { HTMLget, writeTxtFile } from "@utils";
 import { num2alph } from "./util";
 
 
 export default async function (): Promise<string> {
   const
-    htmlRaw = readTxtFile("content/.html")
+    htmlRaw = HTMLget()
 
   , customClassMap: Record<string, string> = {}
 

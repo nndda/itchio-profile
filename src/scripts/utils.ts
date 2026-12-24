@@ -19,6 +19,16 @@ export function writeTxtFile(
   writeFileSync(path, content, textEnc);
 }
 
+export const HTMLPath = resolve(root, "./content/.html");
+export function HTMLget(): string {
+  return readTxtFile(HTMLPath);
+}
+
+export const CSSPath = resolve(root, "./content/.css");
+export function CSSget(): string {
+  return readTxtFile(resolve(root, "./content/.css"));
+}
+
 // git specific
 
 import type { SimpleGit } from "simple-git";

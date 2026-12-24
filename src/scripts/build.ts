@@ -3,7 +3,7 @@ import { col, prop, nano, whyDoesItchIoProfilePageHave5120CharacterCountLimitBut
 import { getCSSRulesArr } from "./optimize/util";
 import html from "./optimize/html";
 import cdnify from "./cdnify";
-import { ghSlug, readTxtFile, writeTxtFile } from "@utils";
+import { CSSget, ghSlug, readTxtFile, writeTxtFile } from "@utils";
 import { getUrls, reJSDelivrMainURL } from "./urls";
 import { chooseNonStale } from "./version";
 
@@ -17,7 +17,7 @@ type CSSTransforms = [ CSSVarTransform, string[] | undefined ];
   , version = (await import("../../package.json")).default.version
   , CDNImportTemplate = `@import url("https://cdn.jsdelivr.net/gh/${repoUser}@${version}/dist/i.css");`
 
-  , rawCSS = await nano(readTxtFile("./content/.css"))
+  , rawCSS = await nano(CSSget())
   , rawHTML = await html()
 
   , urlsAssets = [...new Set(
