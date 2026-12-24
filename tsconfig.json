@@ -20,10 +20,13 @@
     "resolveJsonModule": true,
 
     "paths": {
-      "@utils": [ "./src/scripts/utils.ts" ]
+      "@utils": [ "./src/scripts/utils.ts" ],
+      "@userdata": [ "./content/data.ts" ]
     }
   },
+
   "include": [
+    "./content/data.ts",
     "./src/**/*",
   ]
 }
