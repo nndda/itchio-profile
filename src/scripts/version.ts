@@ -1,7 +1,8 @@
 function hash(data: Uint8Array<ArrayBuffer>) {
-  const hasher = new Bun.CryptoHasher("sha512");
-  hasher.update(data);
-  return hasher.digest("hex");
+  return new Bun.CryptoHasher("sha512")
+    .update(data)
+    .digest("hex")
+  ;
 }
 
 function errNetwork(res: Response) {

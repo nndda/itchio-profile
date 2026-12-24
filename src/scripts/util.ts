@@ -27,7 +27,10 @@ export async function ghSlug(git: SimpleGit): Promise<string> {
   ;
 
   // TODO: consider other platforms
-  return (origin.refs.push || origin.refs.fetch).match(
-    /github\.com[/:]([^/]+\/[^/]+)/
-  )![1].replace(/\.git\/?$/, "");
+  return origin
+    .refs
+    .push
+    .match(/github\.com[/:]([^/]+\/[^/]+)/)![1]
+    .replace(/\.git\/?$/, "")
+  ;
 }
