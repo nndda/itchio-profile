@@ -1,5 +1,5 @@
 import { simpleGit } from "simple-git";
-import { readTxtFile } from "./util";
+import { readTxtFile } from "./utils";
 import { chooseOldest } from "./version";
 
 export const

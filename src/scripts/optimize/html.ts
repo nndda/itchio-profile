@@ -1,5 +1,5 @@
 import { minifyFragment } from "@swc/html";
-import { readTxtFile, writeTxtFile } from "../util";
+import { readTxtFile, writeTxtFile } from "../utils";
 import { num2alph } from "./util";
 
 
