@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "nnda-itchio-profile",
+      "name": "@nnda/itchio-profile",
       "dependencies": {
         "@fortawesome/fontawesome-free": "^7.3.1",
       },
