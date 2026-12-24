@@ -12,10 +12,11 @@
       "ESNext",
       "DOM",
     ],
-    "target": "esnext",
-    "module": "nodenext",
 
-    "moduleResolution": "nodenext",
+    "target": "esnext",
+    "module": "esnext",
+
+    "moduleResolution": "bundler",
     "resolveJsonModule": true
   },
   "include": [
