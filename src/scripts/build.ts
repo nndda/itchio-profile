@@ -17,7 +17,7 @@ type CSSTransforms = [ CSSVarTransform, string[] | undefined ];
   , version = (await import("../../package.json")).default.version
   , CDNImportTemplate = `@import url("https://cdn.jsdelivr.net/gh/${repoUser}@${version}/dist/i.css");`
 
-  , rawCSS = await nano(readTxtFile("./src/styles.css"), true)
+  , rawCSS = await nano(readTxtFile("./src/styles.css"))
   , rawHTML = await html()
 
   , urlsAssets = [...new Set(
