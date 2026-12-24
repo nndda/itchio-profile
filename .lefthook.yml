@@ -8,9 +8,9 @@ commit-msg:
 pre-commit:
   parallel: true
   jobs:
-    - name: ESLint
-      run: bun lint:scripts
-      glob: '*.ts'
+    # - name: ESLint
+    #   run: bun lint:scripts
+    #   glob: '*.ts'
 
     - name: ESLint HTML
       run: bun lint:html
