@@ -1,11 +1,14 @@
-// File handling
-
 import { readFileSync, writeFileSync } from "node:fs";
+import { dirname, resolve } from "path";
 const textEnc: BufferEncoding = "utf-8";
 
-export function readTxtFile(
-  path: string,
-): string {
+const root = resolve(dirname(import.meta.filename), "../../");
+
+export function pathroot(path: string): string {
+  return resolve(root, path);
+}
+
+export function readTxtFile(path: string): string {
   return readFileSync(path, textEnc);
 }
 
