@@ -8,14 +8,14 @@ on:
     paths:
       - '.github/workflows/lint-styles.yml'
       - 'src/config/stylelint.config.ts'
-      - 'src/styles.css'
+      - 'content/.css'
   pull_request:
     branches:
       - main
     paths:
       - '.github/workflows/lint-styles.yml'
       - 'src/config/stylelint.config.ts'
-      - 'src/styles.css'
+      - 'content/.css'
   workflow_dispatch:
 
 jobs:

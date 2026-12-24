@@ -15,13 +15,13 @@ pre-commit:
     - name: ESLint HTML
       run: bun lint:html
       glob:
-        - src/content.html
+        - content/.html
         - src/config/eslint.html.config.ts
 
     - name: Stylelint
       run: bun lint:styles
       glob:
-        - src/styles.css
+        - content/.css
         - src/config/stylelint.config.ts
 
     - name: CSS validation

@@ -6,9 +6,9 @@
 
 Source code & build pipeline for my itch.io profile page.
 
-Main stylesheet: [`src/styles.css`](src/styles.css)
+Main stylesheet: [`content/.css`](content/.css)
 ｜
-Profile content: [`src/content.html`](src/content.html)
+Profile content: [`content/.html`](content/.html)
 
 <br>
 
@@ -160,7 +160,7 @@ Settings used in the itch.io profile page's theme editor.
     bun install
     ```
 
-1. Modify the [`src/styles.css`](src/styles.css) and/or the [`src/content.html`](src/content.html) to your liking.
+1. Modify the [`content/.css`](content/.css) and/or the [`content/.html`](content/.html) to your liking.
 
     See the [Development](#development) section.
 
@@ -195,7 +195,7 @@ I use Firefox, because it has a nice CSS editor feature on its dev tool.
 
 1. Open your itch.io profile page. And clear out the custom CSS field (just clear it out, you don't need to save it).
 2. Open the Firefox Web Developer Tools by pressing <kbd>f12</kbd> or <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>I</kbd>.
-3. Go to the `Style Editor` tab, and import the CSS source file `src/styles.css`.
+3. Go to the `Style Editor` tab, and import the CSS source file `content/.css`.
 
    ![](https://github.com/user-attachments/assets/495e2981-a40e-4d8d-be08-33ddb3567a34)
 
@@ -210,7 +210,7 @@ I use Firefox, because it has a nice CSS editor feature on its dev tool.
 > 2. Select and copy ALL of the content.
 > 3. Go back to the Firefox `Style Editor`, and paste over the imported CSS, **overwriting** it.
 
-As for editing the HTML, I just copy-paste the content of `src/content.html` to the `.user_profile.formatted` element on the `Inspector` tab. Edit it there, and copy it back to the `src/content.html` HTML file.
+As for editing the HTML, I just copy-paste the content of `content/.html` to the `.user_profile.formatted` element on the `Inspector` tab. Edit it there, and copy it back to the `src/content.html` HTML file.
 
 <br>
 

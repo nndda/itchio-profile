@@ -5,7 +5,7 @@ import { num2alph } from "./util";
 
 export default async function (): Promise<string> {
   const
-    htmlRaw = readTxtFile("src/content.html")
+    htmlRaw = readTxtFile("content/.html")
 
   , customClassMap: Record<string, string> = {}
 

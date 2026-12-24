@@ -102,8 +102,8 @@ function cmd(
     , distModified = getModified(status, distFiles)
 
     , srcModified = getModified(status, [
-        "src/styles.css",
-        "src/content.html",
+        "content/.css",
+        "content/.html",
         "src/icons.txt",
         "bun.lock",
         "package.json",
