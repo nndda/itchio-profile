@@ -17,7 +17,11 @@
     "module": "esnext",
 
     "moduleResolution": "bundler",
-    "resolveJsonModule": true
+    "resolveJsonModule": true,
+
+    "paths": {
+      "@utils": [ "./src/scripts/utils.ts" ]
+    }
   },
   "include": [
     "./src/**/*",

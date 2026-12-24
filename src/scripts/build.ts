@@ -3,7 +3,7 @@ import { col, prop, nano, whyDoesItchIoProfilePageHave5120CharacterCountLimitBut
 import { getCSSRulesArr } from "./optimize/util";
 import html from "./optimize/html";
 import cdnify from "./cdnify";
-import { ghSlug, readTxtFile, writeTxtFile } from "./utils";
+import { ghSlug, readTxtFile, writeTxtFile } from "@utils";
 import { getUrls, reJSDelivrMainURL } from "./urls";
 import { chooseNonStale } from "./version";
 

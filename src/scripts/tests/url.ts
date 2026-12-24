@@ -1,4 +1,4 @@
-import { readTxtFile } from "../utils";
+import { readTxtFile } from "@utils";
 
 (async () => {
   // const log: Record<string, string> = {};

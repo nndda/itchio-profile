@@ -2,7 +2,7 @@
 // user/repo@version
 
 import { reHTMLCSSResource, reJSDelivrMainURL } from "./urls";
-import { readTxtFile } from "./utils";
+import { readTxtFile } from "@utils";
 
 export default function (
   str: string,
